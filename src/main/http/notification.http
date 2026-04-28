@@ -1,0 +1,7 @@
+@Host=localhost:8085
+
+###
+POST http://{{ Host }}/api/notifications
+Content-Type: text/plain
+
+Alerta: Servidor de BD con alta latencia 2
